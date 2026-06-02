@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tohir</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:#0a0f0a;color:#f0f0f0;font-family:'DM Sans',sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem}
+.card{width:100%;max-width:420px;background:#111711;border-radius:24px;overflow:hidden;border:1px solid rgba(0,255,100,0.12);box-shadow:0 40px 80px rgba(0,0,0,0.8);animation:rise .7s cubic-bezier(.22,.68,0,1.2) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.car-wrap{position:relative;width:100%;height:250px;overflow:hidden}
+.car-wrap img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .6s ease}
+.car-wrap:hover img{transform:scale(1.05)}
+.car-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 35%,#111711 100%)}
+.badge{position:absolute;top:14px;right:14px;background:rgba(0,255,100,0.85);color:#000;font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:1.5px;padding:4px 14px;border-radius:20px}
+.body{padding:1.5rem 1.5rem 2rem}
+.name{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;letter-spacing:2px;color:#ffffff;line-height:1;margin-bottom:4px}
+.subtitle{font-size:12px;color:rgba(0,255,100,0.6);letter-spacing:3px;text-transform:uppercase;margin-bottom:1.5rem}
+.divider{height:1px;background:rgba(0,255,100,0.1);margin-bottom:1.5rem}
+.btn{display:flex;align-items:center;gap:12px;background:rgba(0,255,100,0.04);border:1px solid rgba(0,255,100,0.12);border-radius:14px;padding:13px 18px;text-decoration:none;color:#f0f0f0;font-size:1rem;font-weight:500;letter-spacing:.5px;transition:background .2s,border-color .2s,transform .15s;margin-bottom:10px}
+.btn:hover{background:rgba(0,255,100,0.1);border-color:rgba(0,255,100,0.35);transform:translateY(-2px)}
+.icon{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.icon-phone{background:#25D366}
+.icon-tg{background:#229ED9}
+.icon svg{width:18px;height:18px;fill:#fff}
+.plate{text-align:center;margin-top:1.4rem;font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:4px;color:rgba(0,255,100,0.15)}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="car-wrap">
+    <img src="tracker.jpg" alt="Chevrolet Tracker">
+    <div class="car-overlay"></div>
+    <span class="badge">CHEVROLET TRACKER</span>
+  </div>
+  <div class="body">
+    <div class="name">Tohir</div>
+    <div class="subtitle">Avtomobil egasi</div>
+    <div class="divider"></div>
+
+    <a href="tel:+998908120002" class="btn">
+      <div class="icon icon-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      </div>
+      +998 90 812 00 02
+    </a>
+
+    <a href="tel:+998507476767" class="btn">
+      <div class="icon icon-phone">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+      </div>
+      +998 50 747 67 67
+    </a>
+
+    <a href="https://t.me/Toxa_1818" target="_blank" class="btn">
+      <div class="icon icon-tg">
+        <svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L8.32 14.617l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.496.969z"/></svg>
+      </div>
+      @Toxa_1818
+    </a>
+
+    <div class="plate">10 B 003 RA · UZB</div>
+  </div>
+</div>
+</body>
+</html>
